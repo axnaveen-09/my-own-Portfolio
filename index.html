@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveenkumar R | Digital Marketer & Founder of CreGrowth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #121212;
+            --bg-card: #161616;
+            --text-primary: #ffffff;
+            --text-secondary: #a3a3a3;
+            --border-color: #262626;
+            --accent-bg: #ffffff;
+            --accent-text: #0a0a0a;
+        }
+        body.light-mode {
+            --bg-primary: #ffffff;
+            --bg-secondary: #f7f7f7;
+            --bg-card: #ffffff;
+            --text-primary: #0a0a0a;
+            --text-secondary: #525252;
+            --border-color: #e5e5e5;
+            --accent-bg: #0a0a0a;
+            --accent-text: #ffffff;
+        }
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .editorial-border {
+            border-color: var(--border-color);
+        }
+        .card-surface {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+        .card-surface:hover {
+            transform: translateY(-4px);
+            border-color: var(--text-primary);
+        }
+        .btn-primary {
+            background-color: var(--accent-bg);
+            color: var(--accent-text);
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .btn-primary:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+        .btn-outline {
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+        .btn-outline:hover {
+            border-color: var(--text-primary);
+        }
+        .text-muted {
+            color: var(--text-secondary);
+        }
+        .bg-subtle {
+            background-color: var(--bg-secondary);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black">
+
+    <!-- Top Architectural Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur-md border-b editorial-border" style="background-color: rgba(10, 10, 10, 0.85);" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="font-display text-lg font-bold tracking-wider uppercase flex items-center gap-2">
+                <span class="w-2.5 h-2.5 inline-block bg-current"></span>
+                NAVEENKUMAR R
+            </a>
+
+            <nav class="hidden lg:flex items-center space-x-7 text-xs font-semibold uppercase tracking-widest text-muted">
+                <a href="#agency" class="hover:text-current transition">CreGrowth</a>
+                <a href="#services" class="hover:text-current transition">Services</a>
+                <a href="#leadership" class="hover:text-current transition">Leadership</a>
+                <a href="#achievements" class="hover:text-current transition">Achievements</a>
+                <a href="#reviews" class="hover:text-current transition">Reviews</a>
+                <a href="#credentials" class="hover:text-current transition">Credentials</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <button onclick="toggleTheme()" class="btn-outline px-3 py-1.5 text-xs font-semibold uppercase tracking-wider cursor-pointer" title="Invert Black & White Theme">
+                    <i class="fa-solid fa-circle-half-stroke mr-1"></i> Invert B/W
+                </button>
+                <a href="https://wa.me/918124630601?text=Hi%20Naveenkumar,%20I%20visited%20your%20portfolio%20and%20want%20to%20discuss%20digital%20marketing%20growth%20for%20my%20business." target="_blank"
+                   class="btn-primary px-4 py-2 text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp"></i> Let's Scale
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="border-b editorial-border py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-8 space-y-7">
+                <div class="inline-flex items-center gap-3 border editorial-border px-3.5 py-1.5 text-xs font-semibold uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-current animate-ping"></span>
+                    Founder @ CreGrowth Digital Marketing • Thanjavur
+                </div>
+
+                <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05]">
+                    Engineering Digital Growth, High-Converting Brands &amp; Scalable Systems.
+                </h1>
+
+                <p class="text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
+                    I am <strong class="text-current">Naveenkumar R</strong> — a Digital Marketer, Growth Strategist, and Founder of <strong class="text-current">CreGrowth Digital Marketing</strong>. From data-driven Meta &amp; Google Ads and Local SEO to high-impact visual branding and n8n workflow automation, I build digital ecosystems that turn local and regional businesses into market leaders.
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="https://wa.me/918124630601?text=Hi%20Naveen,%20I%20want%20to%20grow%20my%20business%20with%20CreGrowth%20Digital%20Marketing." target="_blank"
+                       class="btn-primary px-7 py-4 text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Book Strategy Call
+                    </a>
+                    <a href="https://cregrowth.netlify.app" target="_blank"
+                       class="btn-outline px-7 py-4 text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2.5">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit CreGrowth Agency
+                    </a>
+                </div>
+            </div>
+
+            <!-- Executive Identity & Quick Metrics Box -->
+            <div class="lg:col-span-4 card-surface p-7 space-y-6">
+                <div class="flex items-center justify-between border-b editorial-border pb-4">
+                    <span class="text-xs font-mono uppercase tracking-widest text-muted">00 / EXECUTIVE PROFILE</span>
+                    <span class="text-xs font-mono font-bold">EST. 2025</span>
+                </div>
+
+                <div class="space-y-1">
+                    <h2 class="font-display text-2xl font-bold">Naveenkumar R</h2>
+                    <p class="text-xs uppercase tracking-widest text-muted font-semibold">Digital Marketer &amp; Agency Founder</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 border-y editorial-border py-5">
+                    <div>
+                        <div class="font-display text-3xl font-bold">3x</div>
+                        <div class="text-xs text-muted mt-1">State &amp; Inter-College 2nd Prize Winner</div>
+                    </div>
+                    <div>
+                        <div class="font-display text-3xl font-bold">15+</div>
+                        <div class="text-xs text-muted mt-1">Growth, Creative &amp; Automation Skills</div>
+                    </div>
+                </div>
+
+                <div class="space-y-3 text-xs">
+                    <div class="flex justify-between">
+                        <span class="text-muted uppercase">Agency:</span>
+                        <span class="font-semibold">CreGrowth Digital Marketing</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-muted uppercase">Internship:</span>
+                        <span class="font-semibold">Infosys</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-muted uppercase">Base:</span>
+                        <span class="font-semibold">Thanjavur, Tamil Nadu</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-muted uppercase">Direct Line:</span>
+                        <span class="font-semibold">+91 81246 30601</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 01 / Agency Venture & Experience -->
+    <section id="agency" class="border-b editorial-border py-20 px-4 sm:px-6 lg:px-8 bg-subtle">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-muted">01 / VENTURES &amp; EXPERIENCE</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Leading CreGrowth &amp; Proven Industry Exposure</h2>
+                </div>
+                <p class="text-sm text-muted max-w-md">
+                    Combining entrepreneurial execution across multiple client accounts with structured corporate exposure.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- CreGrowth Micro-Company -->
+                <div class="card-surface p-8 space-y-5">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 text-xs font-bold uppercase tracking-widest btn-primary">FOUNDER &amp; LEAD STRATEGIST</span>
+                        <span class="text-xs font-mono text-muted">OWN VENTURE</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold">CreGrowth Digital Marketing</h3>
+                    <p class="text-sm text-muted leading-relaxed">
+                        Founded and built <strong class="text-current">CreGrowth</strong> as a specialized micro digital marketing agency helping local businesses, service brands, and professionals scale their digital footprint and generate qualified leads.
+                    </p>
+                    <ul class="space-y-2.5 text-sm border-t editorial-border pt-4">
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-bold">—</span>
+                            <span>Delivered end-to-end digital marketing, Meta Ads lead generation, and social media growth for multiple businesses.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-bold">—</span>
+                            <span>Executed Local SEO &amp; Google My Business optimization to capture top map rankings and customer reviews.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-bold">—</span>
+                            <span>Designed high-converting websites, brand posters, and automated lead-routing pipelines using n8n.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Infosys Internship -->
+                <div class="card-surface p-8 space-y-5">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 text-xs font-bold uppercase tracking-widest border editorial-border">CORPORATE INTERNSHIP</span>
+                        <span class="text-xs font-mono text-muted">INDUSTRY EXPOSURE</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold">Infosys</h3>
+                    <p class="text-sm text-muted leading-relaxed">
+                        Completed structured internship training at <strong class="text-current">Infosys</strong>, gaining disciplined analytical thinking, digital workflow execution, and professional problem-solving standards.
+                    </p>
+                    <ul class="space-y-2.5 text-sm border-t editorial-border pt-4">
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-bold">—</span>
+                            <span>Applied structured data analysis, cloud fundamentals, and digital productivity frameworks in real-world scenarios.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-bold">—</span>
+                            <span>Strengthened cross-functional communication, documentation, and agile project delivery habits.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="font-bold">—</span>
+                            <span>Translated technical concepts into practical, client-ready digital growth solutions.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 02 / Core Digital Marketing & Growth Services -->
+    <section id="services" class="border-b editorial-border py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-muted">02 / CORE CAPABILITIES</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Digital Marketing &amp; Growth Services</h2>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterServices('all', this)" class="filter-btn btn-primary px-4 py-2 text-xs font-bold uppercase tracking-wider cursor-pointer">All</button>
+                    <button onclick="filterServices('marketing', this)" class="filter-btn btn-outline px-4 py-2 text-xs font-bold uppercase tracking-wider cursor-pointer">Marketing &amp; Ads</button>
+                    <button onclick="filterServices('creative', this)" class="filter-btn btn-outline px-4 py-2 text-xs font-bold uppercase tracking-wider cursor-pointer">Brand &amp; Design</button>
+                    <button onclick="filterServices('web', this)" class="filter-btn btn-outline px-4 py-2 text-xs font-bold uppercase tracking-wider cursor-pointer">Web &amp; Automation</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 01 -->
+                <div class="service-card card-surface p-7 flex flex-col justify-between" data-category="marketing">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-mono text-xs text-muted">01</span>
+                            <i class="fa-solid fa-chart-line text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3">Performance Digital Marketing</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            ROI-focused Meta Ads (Facebook &amp; Instagram) lead generation campaigns, audience targeting, and local business growth strategies engineered to lower cost-per-lead.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t editorial-border text-xs font-mono uppercase text-muted">
+                        Meta Ads • Lead Gen • Local SEO
+                    </div>
+                </div>
+
+                <!-- 02 -->
+                <div class="service-card card-surface p-7 flex flex-col justify-between" data-category="marketing">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-mono text-xs text-muted">02</span>
+                            <i class="fa-solid fa-hashtag text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3">Social Media Management</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            End-to-end content calendars, brand positioning, reel ideation, profile optimization, and consistent community growth across Instagram, Facebook, and LinkedIn.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t editorial-border text-xs font-mono uppercase text-muted">
+                        Content Strategy • Brand Authority
+                    </div>
+                </div>
+
+                <!-- 03 -->
+                <div class="service-card card-surface p-7 flex flex-col justify-between" data-category="creative">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-mono text-xs text-muted">03</span>
+                            <i class="fa-solid fa-pen-nib text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3">Poster Design &amp; Visual Identity</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Scroll-stopping promotional posters, ad creatives, festival campaigns, and clean UI/UX layouts designed in Canva and Figma to command instant audience attention.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t editorial-border text-xs font-mono uppercase text-muted">
+                        Canva • Figma • UI/UX Design
+                    </div>
+                </div>
+
+                <!-- 04 -->
+                <div class="service-card card-surface p-7 flex flex-col justify-between" data-category="web">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-mono text-xs text-muted">04</span>
+                            <i class="fa-solid fa-laptop-code text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3">AI-Powered Website Creation</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Fast, mobile-responsive landing pages and business websites built with modern AI tools and conversion-focused copywriting to turn visitors into inquiries.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t editorial-border text-xs font-mono uppercase text-muted">
+                        Landing Pages • Conversion UX
+                    </div>
+                </div>
+
+                <!-- 05 -->
+                <div class="service-card card-surface p-7 flex flex-col justify-between" data-category="web">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-mono text-xs text-muted">05</span>
+                            <i class="fa-solid fa-diagram-project text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3">n8n Marketing Automation</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Automated lead capture workflows connecting ad forms, Google Sheets, WhatsApp alerts, and CRM pipelines so you never miss a hot prospect.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t editorial-border text-xs font-mono uppercase text-muted">
+                        n8n Workflows • Python Basics
+                    </div>
+                </div>
+
+                <!-- 06 -->
+                <div class="service-card card-surface p-7 flex flex-col justify-between" data-category="creative">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-mono text-xs text-muted">06</span>
+                            <i class="fa-solid fa-camera-retro text-lg"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3">Brand Photography &amp; Data Insights</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Authentic product and brand photography paired with structured Excel campaign reporting and data analysis to guide smarter marketing decisions.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t editorial-border text-xs font-mono uppercase text-muted">
+                        Photography • Data Analysis
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03 / Leadership Qualities -->
+    <section id="leadership" class="border-b editorial-border py-20 px-4 sm:px-6 lg:px-8 bg-subtle">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-muted">03 / LEADERSHIP &amp; EXECUTION</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Leadership Principles That Drive Results</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="card-surface p-6 space-y-3">
+                    <div class="font-mono text-xs font-bold uppercase tracking-widest text-muted">PILLAR 01</div>
+                    <h3 class="font-display text-lg font-bold">Ownership &amp; Initiative</h3>
+                    <p class="text-sm text-muted leading-relaxed">
+                        Built CreGrowth from the ground up — taking end-to-end accountability from client pitching and strategy to creative execution and lead delivery.
+                    </p>
+                </div>
+
+                <div class="card-surface p-6 space-y-3">
+                    <div class="font-mono text-xs font-bold uppercase tracking-widest text-muted">PILLAR 02</div>
+                    <h3 class="font-display text-lg font-bold">Persuasive Communication</h3>
+                    <p class="text-sm text-muted leading-relaxed">
+                        Proven stage presence and idea articulation through winning 2nd Prize in inter-college Paper Presentations and Project Expos.
+                    </p>
+                </div>
+
+                <div class="card-surface p-6 space-y-3">
+                    <div class="font-mono text-xs font-bold uppercase tracking-widest text-muted">PILLAR 03</div>
+                    <h3 class="font-display text-lg font-bold">Systems Thinking</h3>
+                    <p class="text-sm text-muted leading-relaxed">
+                        Replacing manual bottlenecks with repeatable n8n automation workflows, structured content calendars, and measurable KPI tracking.
+                    </p>
+                </div>
+
+                <div class="card-surface p-6 space-y-3">
+                    <div class="font-mono text-xs font-bold uppercase tracking-widest text-muted">PILLAR 04</div>
+                    <h3 class="font-display text-lg font-bold">Agile Adaptability</h3>
+                    <p class="text-sm text-muted leading-relaxed">
+                        Rapidly adopting emerging AI website creation, cloud tools, and modern marketing frameworks to keep clients ahead of competitors.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04 / Achievements & Recognition -->
+    <section id="achievements" class="border-b editorial-border py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-muted">04 / HONORS &amp; RECOGNITION</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Competitive Achievements</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card-surface p-8 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 text-xs font-bold uppercase btn-primary">2ND PRIZE + CASH AWARD</span>
+                        <i class="fa-solid fa-award text-xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold">Project Expo Winner</h3>
+                    <p class="text-sm font-semibold">Nachimuthu Polytechnic College, Pollachi</p>
+                    <p class="text-xs text-muted leading-relaxed">
+                        Recognized for innovative project architecture, live demonstration, and practical problem-solving impact with a cash prize.
+                    </p>
+                </div>
+
+                <div class="card-surface p-8 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 text-xs font-bold uppercase btn-primary">2ND PRIZE</span>
+                        <i class="fa-solid fa-trophy text-xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold">Project Expo Winner</h3>
+                    <p class="text-sm font-semibold">Sankar Polytechnic College, Tirunelveli</p>
+                    <p class="text-xs text-muted leading-relaxed">
+                        Awarded Second Prize among competing technical teams for clear execution, usability, and real-world applicability.
+                    </p>
+                </div>
+
+                <div class="card-surface p-8 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 text-xs font-bold uppercase btn-primary">2ND PRIZE</span>
+                        <i class="fa-solid fa-microphone-lines text-xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold">Paper Presentation Winner</h3>
+                    <p class="text-sm font-semibold">Arasu Engineering College, Kumbakonam</p>
+                    <p class="text-xs text-muted leading-relaxed">
+                        Demonstrated research clarity, structured presentation skills, and confident Q&amp;A defense before an academic jury.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 05 / Client Reviews & Results -->
+    <section id="reviews" class="border-b editorial-border py-20 px-4 sm:px-6 lg:px-8 bg-subtle">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-muted">05 / CLIENT REVIEWS</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Trusted by Growing Businesses</h2>
+                </div>
+                <p class="text-sm text-muted max-w-md">
+                    Real feedback from business owners and professionals who scaled their visibility and leads through CreGrowth Digital Marketing.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card-surface p-7 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-mono uppercase tracking-widest text-muted">LOCAL SEO &amp; MAPS</span>
+                            <span class="text-xs tracking-widest">★★★★★</span>
+                        </div>
+                        <p class="text-sm leading-relaxed">
+                            "Naveen and his CreGrowth team transformed our Google Maps presence in Thanjavur. Within weeks, our local search visibility jumped and genuine walk-in customer inquiries increased consistently."
+                        </p>
+                    </div>
+                    <div class="border-t editorial-border pt-4">
+                        <div class="font-display font-bold text-sm">Local Retail &amp; Beauty Studio</div>
+                        <div class="text-xs text-muted">Thanjavur • Google My Business Growth</div>
+                    </div>
+                </div>
+
+                <div class="card-surface p-7 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-mono uppercase tracking-widest text-muted">META ADS &amp; POSTERS</span>
+                            <span class="text-xs tracking-widest">★★★★★</span>
+                        </div>
+                        <p class="text-sm leading-relaxed">
+                            "His poster designs and Meta lead generation campaigns gave us high-quality leads at a very controlled ad budget. Very responsive, clear communication, and strong marketing sense."
+                        </p>
+                    </div>
+                    <div class="border-t editorial-border pt-4">
+                        <div class="font-display font-bold text-sm">Service &amp; Advisory Partner</div>
+                        <div class="text-xs text-muted">Tamil Nadu • Meta Lead Generation</div>
+                    </div>
+                </div>
+
+                <div class="card-surface p-7 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-mono uppercase tracking-widest text-muted">WEB &amp; AUTOMATION</span>
+                            <span class="text-xs tracking-widest">★★★★★</span>
+                        </div>
+                        <p class="text-sm leading-relaxed">
+                            "Clean website design paired with instant lead routing to Google Sheets saved our team hours every week. Naveenkumar delivers agency-level quality with complete dedication."
+                        </p>
+                    </div>
+                    <div class="border-t editorial-border pt-4">
+                        <div class="font-display font-bold text-sm">Education &amp; Training Academy</div>
+                        <div class="text-xs text-muted">Website &amp; Lead Funnel Setup</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 06 / Skill Matrix & Education Credentials -->
+    <section id="credentials" class="border-b editorial-border py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12">
+            <!-- Skills Matrix -->
+            <div class="lg:col-span-6 space-y-6">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-muted">06 / SKILL MATRIX</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold mt-2">Marketing, Creative &amp; Tech Stack</h2>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Digital Marketing Strategy</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Meta Ads &amp; Lead Generation</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Local SEO &amp; GMB</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Social Media Management</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Poster Design (Canva)</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">UI/UX &amp; Figma</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">AI Website Creation</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">n8n Workflow Automation</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Brand Photography</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Data Analysis &amp; Excel</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Cloud Computing</span>
+                    <span class="px-3.5 py-2 text-xs font-bold border editorial-border">Python (Basic)</span>
+                </div>
+            </div>
+
+            <!-- Education Table -->
+            <div class="lg:col-span-6 space-y-6">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-muted">07 / ACADEMIC RECORD</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold mt-2">Education &amp; Qualifications</h2>
+                </div>
+                <div class="border editorial-border divide-y editorial-border">
+                    <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <div class="font-display font-bold text-base">Diploma in Computer Engineering</div>
+                            <div class="text-xs text-muted">Periyar Centenary Polytechnic College, Thanjavur (DOT)</div>
+                        </div>
+                        <span class="font-mono text-xs font-bold">2027</span>
+                    </div>
+                    <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <div class="font-display font-bold text-base">Higher Secondary Certificate (HSC)</div>
+                            <div class="text-xs text-muted">Kalyanasundaram Higher Secondary School, Thanjavur</div>
+                        </div>
+                        <span class="font-mono text-xs font-bold">MAR 2025 • 53.17%</span>
+                    </div>
+                    <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <div class="font-display font-bold text-base">Secondary School Leaving Certificate (SSLC)</div>
+                            <div class="text-xs text-muted">Kalyanasundaram Higher Secondary School, Thanjavur</div>
+                        </div>
+                        <span class="font-mono text-xs font-bold">APR 2023 • 48.2%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 08 / Direct Project Brief & Contact -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-subtle">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-5 space-y-6">
+                <span class="text-xs font-mono uppercase tracking-widest text-muted">08 / START A CONVERSATION</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold">Ready to Grow Your Brand?</h2>
+                <p class="text-sm text-muted leading-relaxed">
+                    Whether you need high-converting Meta Ads, Local SEO dominance, social media management, a modern business website, or automated n8n workflows — reach out directly.
+                </p>
+
+                <div class="space-y-4 pt-2 text-sm border-t editorial-border">
+                    <div>
+                        <div class="text-xs font-mono uppercase text-muted">Direct Phone &amp; WhatsApp</div>
+                        <div class="font-semibold mt-0.5">+91 81246 30601 / +91 97906 53982</div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-mono uppercase text-muted">Email Addresses</div>
+                        <div class="font-semibold mt-0.5">axnave09@gmail.com • axnave09@outlook.com</div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-mono uppercase text-muted">Office / Base Address</div>
+                        <div class="font-semibold mt-0.5">24, Shanmuganathan Nagar, Villar Road, Thanjavur - 613001</div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-mono uppercase text-muted">Languages</div>
+                        <div class="font-semibold mt-0.5">Tamil (Native) • English (Working Proficiency)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <form onsubmit="sendBrief(event)" class="card-surface p-8 space-y-5">
+                    <h3 class="font-display text-xl font-bold">Send a Project Brief via WhatsApp</h3>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-mono uppercase text-muted mb-1.5">Your Name / Brand</label>
+                            <input type="text" id="clientName" required placeholder="e.g., Karthik / Studio Name"
+                                   class="w-full px-4 py-3 text-sm bg-transparent border editorial-border focus:outline-none focus:border-current">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-mono uppercase text-muted mb-1.5">Growth Service Needed</label>
+                            <select id="serviceChoice"
+                                    class="w-full px-4 py-3 text-sm bg-transparent border editorial-border focus:outline-none focus:border-current">
+                                <option value="Full Digital Marketing & Meta Ads" class="text-black">Full Digital Marketing &amp; Meta Ads</option>
+                                <option value="Local SEO & Google Maps Ranking" class="text-black">Local SEO &amp; Google Maps Ranking</option>
+                                <option value="Social Media Management & Posters" class="text-black">Social Media Management &amp; Posters</option>
+                                <option value="Business Website Creation" class="text-black">Business Website Creation</option>
+                                <option value="n8n Lead Workflow Automation" class="text-black">n8n Lead Workflow Automation</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-mono uppercase text-muted mb-1.5">Business Goal &amp; Project Details</label>
+                        <textarea id="projectGoal" rows="4" required placeholder="Tell me about your business, target audience, and what results you want to achieve..."
+                                  class="w-full px-4 py-3 text-sm bg-transparent border editorial-border focus:outline-none focus:border-current"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-full py-4 text-xs font-bold uppercase tracking-widest inline-flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Dispatch Brief to Naveenkumar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t editorial-border py-8 px-4 sm:px-6 lg:px-8 text-xs text-muted">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>&copy; 2026 NAVEENKUMAR R — FOUNDER @ CREGROWTH DIGITAL MARKETING.</div>
+            <div class="flex items-center gap-6 font-mono uppercase">
+                <a href="https://cregrowth.netlify.app" target="_blank" class="hover:text-current">CreGrowth.netlify.app</a>
+                <span>Thanjavur, TN</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('light-mode');
+            const nav = document.getElementById('navbar');
+            if (document.body.classList.contains('light-mode')) {
+                nav.style.backgroundColor = 'rgba(255, 255, 255, 0.9)';
+            } else {
+                nav.style.backgroundColor = 'rgba(10, 10, 10, 0.85)';
+            }
+        }
+
+        function filterServices(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('btn-primary');
+                b.classList.add('btn-outline');
+            });
+            btn.classList.remove('btn-outline');
+            btn.classList.add('btn-primary');
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function sendBrief(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const service = document.getElementById('serviceChoice').value;
+            const goal = document.getElementById('projectGoal').value;
+            const msg = `Hi Naveenkumar,%0A*Client / Brand:* ${encodeURIComponent(name)}%0A*Service:* ${encodeURIComponent(service)}%0A*Goal:* ${encodeURIComponent(goal)}`;
+            window.open(`https://wa.me/918124630601?text=${msg}`, '_blank');
+        }
+    </script>
+</body>
+</html>
